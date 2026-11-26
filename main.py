@@ -6,8 +6,8 @@ Why it wins: it is one invented compound that lands on the first read.
 "Ctrl+Z" is the universal undo — every builder on make.fun has hammered it
 after a bad deploy — and "Zillionaire" twists it into a fortune built out of
 never committing to a mistake. The scene is instant: a tycoon whose entire
-empire is just things he undid. No explanation needed, no spaces, 15
-characters, and it sounds like a handle its owner would happily wear.
+empire is just things he undid, so the word is both the joke and the
+username's own legend — funny on first read, memorable on the leaderboard.
 
 The program writes exactly that one word to $MAKEFUN_OUTPUT_DIR/entry.txt
 and nothing else. It never writes into the repository folder: the grader
